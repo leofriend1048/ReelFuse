@@ -1,10 +1,11 @@
-import { SpotlightPreview } from '@/components/spotlightpreview'
+'use client'
 
-export default function Home() {  
-  
-  return (
-    <main className="bg-black min-h-screen">
-<SpotlightPreview />
-    </main>
-  )
+export default function Home() {
+  // Automatically redirect all users to /reports
+  if (typeof window !== 'undefined') {
+    window.location.href = '/reports'
+  }
+
+  // Return null since we're redirecting
+  return null
 }
