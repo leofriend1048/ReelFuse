@@ -70,6 +70,9 @@
     "vercel": "^32.7.2",
     "zod": "^3.23.8"
   },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild", "sharp"]
+  },
   "devDependencies": {
     "@types/cookie": "^1.0.0",
     "@types/fluent-ffmpeg": "^2.1.27",
